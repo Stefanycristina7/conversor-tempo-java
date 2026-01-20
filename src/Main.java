@@ -9,15 +9,15 @@ public class Main {
 
         do {
             System.out.println("""
-                    *-----------------------*
+                    *--------------------------*
                         Conversor de tempo
-                    *-----------------------*   \s
+                    *--------------------------*   \s
                     1 - Hora em minutos(h -> m)
                     2 - Hora em segundos(h -> s)
                     3 - Hora em dias(h -> d)
                     4 - Dia em hora(d -> h)
                     5 - Sair
-                    *-----------------------*  \s
+                    *--------------------------* \s
                     """);
             opcao = entrada.nextInt();
             switch (opcao) {
@@ -50,44 +50,46 @@ public class Main {
 
             }
         } while (opcao != 5);
-
+        entrada.close();
     }
 
     //Métodos que realizam as conversões
     public static void horaEmMinutos(int hora) {
         int minutos = hora * 60;
-        System.out.println("*-----------------------*");
-        pluralizarPalavras(hora,"Hora","Horas");
-        System.out.println("Minutos: " + minutos + " minutos");
+        System.out.println("*--------------------------*");
+        pluralizarPalavras(hora, "Hora", "Horas");
+        System.out.println("Minutos: " + minutos);
     }
 
     public static void horaEmSegundos(int hora) {
         int segundos = hora * 3600;
-        System.out.println("*-----------------------*");
-        pluralizarPalavras(hora,"Hora","Horas");
+        System.out.println("*--------------------------*");
+        pluralizarPalavras(hora, "Hora", "Horas");
         System.out.println("Segundos: " + segundos + " segundos");
     }
 
     public static void horaEmDia(int hora) {
         int dia = hora / 24;
-        System.out.println("*-----------------------*");
-        pluralizarPalavras(hora,"Hora","Horas");
-        pluralizarPalavras(dia,"Dia","Dias");
+        System.out.println("*--------------------------*");
+        pluralizarPalavras(hora, "Hora", "Horas");
+        pluralizarPalavras(dia, "Dia", "Dias");
     }
-    public static void diaEmHora(int dia){
-        int hora = dia*24;
-        System.out.println("*-----------------------*");
-        pluralizarPalavras(dia,"Dia","Dias");
-        pluralizarPalavras(hora,"Hora","Horas");
+
+    public static void diaEmHora(int dia) {
+        int hora = dia * 24;
+        System.out.println("*--------------------------*");
+        pluralizarPalavras(dia, "Dia", "Dias");
+        pluralizarPalavras(hora, "Hora", "Horas");
 
     }
+
 
     // Exibe a palavra "hora" no singular ou plural de acordo com o valor informado
-    public static void pluralizarPalavras(int valor,String singular,String plural){
-        if(valor == 1){
-            System.out.println(singular+": "+valor + " "+singular);
-        }else{
-            System.out.println(plural+": "+valor +" "+plural);
+    public static void pluralizarPalavras(int valor, String singular, String plural) {
+        if (valor == 1) {
+            System.out.println(singular + ": " + valor);
+        } else {
+            System.out.println(plural + ": " + valor);
         }
     }
 
