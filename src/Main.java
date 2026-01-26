@@ -12,9 +12,9 @@ public class Main {
                     *--------------------------*
                         Conversor de tempo
                     *--------------------------*   \s
-                    1 - Hora em minutos(h -> m)
-                    2 - Hora em segundos(h -> s)
-                    3 - Hora em dias(h -> d)
+                    1 - Hora em minuto(h -> m)
+                    2 - Hora em segundo(h -> s)
+                    3 - Hora em dia(h -> d)
                     4 - Dia em hora(d -> h)
                     5 - Sair
                     *--------------------------* \s
@@ -65,7 +65,7 @@ public class Main {
         int segundos = hora * 3600;
         System.out.println("*--------------------------*");
         pluralizarPalavras(hora, "Hora", "Horas");
-        System.out.println("Segundos: " + segundos + " segundos");
+        System.out.println("Segundos: " + segundos);
     }
 
     public static void horaEmDia(int hora) {
