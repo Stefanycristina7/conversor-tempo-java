@@ -27,7 +27,7 @@ git clone https://github.com/Stefanycristina7/conversor-tempo-java.git
 cd conversor-tempo-java
 ```
 
-## Exemplo de uso
+## 💡Exemplo de uso
 ```text
 *--------------------------*
     Conversor de tempo
